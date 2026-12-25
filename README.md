@@ -1,16 +1,14 @@
-## Hi there 👋
+![辰飞航空 CFAT · FPV 飞行与工程](./cfat.svg)
 
-<!--
-**252303578qq/252303578qq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+这里记录为飞手和教练开发的工具。训练复盘从一个问题开始，**同一条赛道，快的那一圈赢在哪里？**
 
-Here are some ideas to get you started:
+### 正在做的事
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| 飞行训练 | 赛道设计 | 多机编队 |
+| :--- | :--- | :--- |
+| 把计时数据和机载画面对齐，逐圈对照入弯、过门和出弯的线路。 | 在三维场景里布置旗门和障碍，把场地上的想法带到模拟器里试飞。 | 把航线、队形和时间放在同一个视图里，检查每架飞机在转场时的位置。 |
+| **01**　FPV Training | **02**　Track Design | **03**　Formation Flight |
+
+### 飞行笔记
+
+复盘时，先选两个连续的门。把两圈画面停在第一个门前，观察机头朝向和入弯位置，再看飞到第二个门用了多久。下一轮只改一个动作，看看时间差还在不在。
